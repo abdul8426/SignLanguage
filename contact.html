@@ -1,0 +1,158 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SignBridge - Learn</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="contact.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+
+        <a href="index.html" class="logo">
+            Sign<span>Bridge</span>
+        </a>
+
+        <nav class="nav-links">
+            <a href="index.html" data-page="index.html">Home</a>
+            <a href="learn.html" data-page="learn.html">Learn</a>
+            <a href="plans.html" data-page="plans.html">Plans</a>
+            <a href="about.html" data-page="about.html">About</a>
+            <a href="contact.html" data-page="contact.html">Contact</a>
+            <a href="login.html" class="login-btnn">Log In</a>
+        </nav>
+
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+        <span class="tag">GET IN TOUCH</span>
+        <h1>Let's Start a <span>Conversation.</span></h1>
+        <p>
+            Have questions, suggestions, or feedback?
+            We'd love to hear from you. Send us a message
+            and let's make communication more accessible.
+        </p>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact-container">
+
+        <div class="contact-info">
+            <h2>Contact Information</h2>
+            <p>
+                We're here to help you. Reach out to us
+                through any of the following channels.
+            </p>
+
+            <div class="info-item">
+                <div class="info-icon">✉</div>
+                <div>
+                    <h4>Email Us</h4>
+                    <p>abdul8426n@gmail.com</p>
+                </div>
+            </div>
+
+
+            <div class="info-item">
+                <div class="info-icon">✉</div>
+                <div>
+                    <h4>Phone</h4>
+                    <p>+91 98765 43210</p>
+                </div>
+            </div>
+
+            <div class="info-item">
+                <div class="info-icon">📍</div>
+                <div>
+                    <h4>Our Location</h4>
+                    <p>Chennai, Tamil Nadu, India</p>
+                </div>
+            </div>
+
+            <div class="info-item">
+                <div class="info-icon">🕒</div>
+                <div>
+                    <h4>Working Hours</h4>
+                    <p>Monday – Saturday</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="contact-form">
+            <h2>Send Us a Message</h2>
+            <p>Fill out the form below. We'll be happy to help.</p>
+
+            <form id="contactForm">
+
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name"
+                        placeholder="Enter your full name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email"
+                        placeholder="Enter your email address" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="subject">Subject</label>
+                    <input type="text" id="subject"
+                        placeholder="Enter message subject" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Your Message</label>
+                    <textarea id="message"
+                        placeholder="Write your message here..."
+                        required></textarea>
+                </div>
+
+                <button type="submit" class="submit-btn">
+                    Send Message →
+                </button>
+
+                <div class="success-message" id="successMessage">
+                    ✓ Your message has been submitted successfully!
+                </div>
+
+            </form>
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        © 2026 SignBridge. All Rights Reserved.
+        Making communication accessible for everyone.
+    </footer>
+
+    <script>
+        const contactForm = document.getElementById('contactForm');
+        const successMessage = document.getElementById('successMessage');
+
+        contactForm.addEventListener('submit', function(event) {
+            event.preventDefault();
+
+            successMessage.style.display = 'block';
+
+            contactForm.reset();
+        });
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign Language - Sign In</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <svg class="bg-waves" viewBox="0 0 1440 900" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="topWaveGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#9e6bff" stop-opacity="0.52"/>
+        <stop offset="65%" stop-color="#cbb0ff" stop-opacity="0.22"/>
+        <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+      </linearGradient>
+      <linearGradient id="bottomWaveGrad" x1="100%" y1="100%" x2="0%" y2="0%">
+        <stop offset="0%" stop-color="#9e6bff" stop-opacity="0.48"/>
+        <stop offset="65%" stop-color="#d2bcff" stop-opacity="0.2"/>
+        <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+      </linearGradient>
+    </defs>
+
+    <path d="M0,0 L460,0 C390,140 240,180 120,240 C50,275 15,330 0,390 Z" fill="url(#topWaveGrad)"/>
+    <path d="M0,255 C140,170 330,220 595,0" fill="none" stroke="#9e6bff" stroke-opacity="0.45" stroke-width="1.5"/>
+    <path d="M0,740 C160,720 260,810 380,900 L0,900 Z" fill="url(#topWaveGrad)" opacity="0.75"/>
+    <path d="M0,695 C230,680 340,790 480,900" fill="none" stroke="#9e6bff" stroke-opacity="0.28" stroke-width="1.5"/>
+    <path d="M1440,560 C1330,630 1290,770 1130,900 L1440,900 Z" fill="url(#bottomWaveGrad)"/>
+    <path d="M1440,505 C1305,600 1245,765 1040,900" fill="none" stroke="#9e6bff" stroke-opacity="0.32" stroke-width="1.5"/>
+  </svg>
+
+  <main class="container">
+
+    <section class="brand-section">
+      <h1 class="brand-title">
+        <span class="dark">Sign</span>
+        <span class="purple">Language</span>
+      </h1>
+      <p class="brand-subtitle">Bridging the Communication Gap</p>
+      <div class="brand-divider"></div>
+    </section>
+
+    <section class="login-card">
+
+      <div class="card-header">
+        <h2>Welcome Back</h2>
+        <p>Enter your OTP</p>
+      </div>
+
+      <form id="loginForm" novalidate>
+
+        <div class="form-group">
+          <span class="input-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="4" width="20" height="16" rx="2"/>
+              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+            </svg>
+          </span>
+
+          <input type="email" id="emailInput"  name="email" class="form-input" placeholder="Enter OTP" autocomplete="email" aria-describedby="emailError" required>
+
+          <small class="validation-message" id="emailError" aria-live="polite"></small>
+        </div>
+
+
+
+       
+
+        <button type="submit" class="btn-submit">
+          <span>Submit</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="5" y1="12" x2="19" y2="12"/>
+            <polyline points="12 5 19 12 12 19"/>
+          </svg>
+        </button>
+    
+
+      </form>
+
+
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
