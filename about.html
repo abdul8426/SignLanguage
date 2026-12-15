@@ -1,0 +1,423 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SignBridge - About</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="home.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+
+        <a href="index.html" class="logo">
+            Sign<span>Bridge</span>
+        </a>
+
+        <nav class="nav-links">
+            <a href="index.html" data-page="index.html">Home</a>
+            <a href="learn.html" data-page="learn.html">Learn</a>
+            <a href="plans.html" data-page="plans.html">Plans</a>
+            <a href="about.html" data-page="about.html">About Us</a>
+            <a href="contact.html" data-page="contact.html">Contact</a>
+            <a href="login.html" class="login-bn">Log In</a>
+        </nav>
+
+
+    </header>
+
+
+    <!-- ABOUT SECTION -->
+    <main class="about-wrapper">
+
+        <div class="about-heading">
+            <span class="section-tag">MEET OUR TEAM</span>
+
+            <h1>The People Behind <span>SignBridge</span></h1>
+
+            <p>
+                Meet the people working towards making
+                communication easier and more accessible
+                through Indian Sign Language.
+            </p>
+        </div>
+
+
+        <!-- TWO PROFILE CARDS -->
+        <section class="team-container">
+
+            <!-- PERSON ONE -->
+            <div class="team-card">
+
+                <div class="profile-image">
+                    <img src="Images/fahad.jpeg" alt="Founder profile photo">
+                </div>
+
+                <h2>Mikey </h2>
+
+                <h3>FOUNDER & CEO</h3>
+
+                <p class="person-description">
+                    Created a application signbrige on 2026 nov with a mission of communication between the deaf people with the help of internet
+                </p>
+
+                <a href="https://www.linkedin.com/in/mohamed-fahad-98393b414?utm_source=share_via&utm_content=profile&utm_medium=member_android" 
+                   target="_blank" class="linkedin-btn">
+                    LinkedIn <span>in</span>
+                </a>
+
+            </div>
+
+
+            <!-- PERSON TWO -->
+            <div class="team-card">
+
+                <div class="profile-image">
+                    <img src="Images/abu.jpeg" alt="Team member profile photo">
+                </div>
+
+                <h2>Abdul Rahman</h2>
+
+                <h3>PROJECT & DESIGN LEAD</h3>
+
+                <p class="person-description">
+                    Developer the application and managing the following documents with the managing Position of the company
+                </p>
+
+                <a href="https://www.linkedin.com/in/abdulrahman8426?utm_source=share_via&utm_content=profile&utm_medium=member_android" 
+                   target="_blank" class="linkedin-btn">
+                    LinkedIn <span>in</span>
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+        <p>
+            © 2026 SignBridge. Connecting People Through Communication.
+        </p>
+    </footer>
+
+</body>
+</html>
+     
+
+
+<style>
+    * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: #fbfaff;
+    color: #17152b;
+}
+
+/* NAVBAR */
+
+.navbar {
+    width: 100%;
+    min-height: 75px;
+    padding: 15px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #ffffff;
+    border-bottom: 1px solid #eee9f8;
+}
+
+.logo {
+    text-decoration: none;
+    color: #17152b;
+    font-size: 25px;
+    font-weight: 800;
+}
+
+.logo span {
+    color: #7137d5;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #55516a;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #7137d5;
+}
+
+.login-btnn {
+    padding: 10px 20px;
+    background: #7137d5;
+    color: white !important;
+    border-radius: 7px;
+}
+
+/* ABOUT SECTION */
+
+.about-wrapper {
+    min-height: 80vh;
+    padding: 65px 7% 80px;
+}
+
+.about-heading {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 65px;
+}
+
+.section-tag {
+    display: inline-block;
+    color: #7137d5;
+    background: #eee6fc;
+    padding: 8px 17px;
+    border-radius: 30px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    margin-bottom: 20px;
+}
+
+.about-heading h1 {
+    font-size: 35px;
+    font-weight: 800;
+    margin-bottom: 18px;
+    line-height: 1.3;
+}
+
+.about-heading h1 span {
+    color: #7137d5;
+}
+
+.about-heading p {
+    color: #77738a;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* TEAM CONTAINER */
+
+.team-container {
+    max-width: 1000px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 45px;
+}
+
+/* PROFILE CARD */
+
+.team-card {
+    background: #ffffff;
+    text-align: center;
+    padding: 35px 35px 30px;
+    border-radius: 12px;
+    border: 1px solid #eee8f8;
+    box-shadow: 0 12px 35px rgba(65, 39, 115, 0.07);
+    transition: 0.3s ease;
+}
+
+.team-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 18px 40px rgba(65, 39, 115, 0.12);
+}
+
+/* PROFILE IMAGE */
+
+.profile-image {
+    width: 145px;
+    height: 145px;
+    margin: 0 auto 28px;
+    padding: 5px;
+    border: 2px solid #7137d5;
+    border-radius: 50%;
+    background: #f0e9fc;
+}
+
+.profile-image img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* NAME AND DESIGNATION */
+
+.team-card h2 {
+    color: #34206c;
+    font-size: 27px;
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+
+.team-card h3 {
+    color: #6d8b70;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    margin-bottom: 22px;
+}
+
+/* DESCRIPTION */
+
+.person-description {
+    color: #55516a;
+    font-size: 14px;
+    line-height: 1.9;
+    min-height: 105px;
+    text-align: justify;
+    margin-bottom: 25px;
+}
+
+/* LINKEDIN BUTTON */
+
+.linkedin-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    min-width: 150px;
+    padding: 12px 22px;
+    background: #f1ecfa;
+    color: #513b83;
+    border-radius: 7px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.linkedin-btn span {
+    background: #513b83;
+    color: white;
+    font-size: 12px;
+    padding: 2px 4px;
+    border-radius: 2px;
+}
+
+.linkedin-btn:hover {
+    background: #7137d5;
+    color: white;
+}
+
+.linkedin-btn:hover span {
+    background: white;
+    color: #7137d5;
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 25px 15px;
+    background: #ffffff;
+    border-top: 1px solid #eee9f8;
+    color: #77738a;
+    font-size: 12px;
+}
+
+/* TABLET */
+
+@media (max-width: 850px) {
+
+    .team-container {
+        gap: 25px;
+    }
+
+    .team-card {
+        padding: 30px 22px;
+    }
+
+    .about-heading h1 {
+        font-size: 30px;
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    .navbar {
+        padding: 15px 5%;
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .nav-links {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 16px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+    .about-wrapper {
+        padding: 45px 20px;
+    }
+
+    .about-heading {
+        margin-bottom: 40px;
+    }
+
+    .about-heading h1 {
+        font-size: 27px;
+    }
+
+    .about-heading p {
+        font-size: 13px;
+    }
+
+    .team-container {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .team-card {
+        padding: 30px 25px;
+    }
+
+    .profile-image {
+        width: 125px;
+        height: 125px;
+    }
+
+    .team-card h2 {
+        font-size: 24px;
+    }
+
+    .person-description {
+        min-height: auto;
+    }
+}
+</style>
