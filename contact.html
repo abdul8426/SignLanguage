@@ -1,0 +1,1001 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SignBridge - Contact</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+     href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="stylesheet" href="contact.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+   
+<header class="navbar">
+    <a href="index.html" class="logo">
+        Sign<span>Bridge</span>
+    </a>
+
+    <nav class="nav-links">
+        <a href="index.html" data-page="index.html">Home</a>
+        <a href="learn.html" data-page="learn.html">Learn</a>
+        <a href="plans.html" data-page="plans.html">Plans</a>
+        <a href="about.html" data-page="about.html">About Us</a>
+        <a href="contact.html" class="active-link" data-page="contact.html">Contact</a>
+        <a href="login.html" class="login-btn">Log In</a>
+    </nav>
+</header>
+
+
+    <!-- CONTACT SECTION -->
+    <main class="contact-wrapper">
+
+        <div class="contact-container">
+
+            <!-- LEFT CONTACT INFORMATION -->
+            <section class="contact-info">
+
+                <div class="window-dots">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+
+                <div class="info-content">
+                    <h2>Get in touch</h2>
+
+                    <p class="info-description">
+                        We'd love to hear from you. Our SignBridge
+                        team is always here to help you.
+                    </p>
+
+                    <div class="info-item">
+                        <div class="info-heading">
+                            <span class="info-icon">✉</span>
+                            <h3>Chat with us</h3>
+                        </div>
+                        <p>Our friendly team is here to help.</p>
+                        <a href="mailto:abdul8426n@gmail.com">
+                            abdul8426n@gmail.com
+                        </a>
+                    </div>
+
+                    <div class="info-item">
+                        <div class="info-heading">
+                            <span class="info-icon">⌖</span>
+                            <h3>Our Mission</h3>
+                        </div>
+                        <p>
+                            Connecting people through
+                            Sign Language.
+                        </p>
+                        <span>Communication for everyone.</span>
+                    </div>
+
+                    <div class="info-item">
+                        <div class="info-heading">
+                            <span class="info-icon">☎</span>
+                            <h3>Support</h3>
+                        </div>
+                        <p>Need technical assistance?</p>
+                        <a href="mailto:abdul8426n@gmail.com">
+                            Contact our support team
+                        </a>
+                    </div>
+                </div>
+
+                <div class="social-links">
+
+                <a href="https://www.facebook.com/" target="_blank" aria-label="Facebook">
+                 <span class="facebook-icon">f</span>
+                </a>
+
+               <a href="https://www.instagram.com/miike.rr" target="_blank" aria-label="Instagram">
+                 <i class="fa-brands fa-instagram"></i>
+               </a>
+    
+               <a href="https://www.linkedin.com/in/abdulrahman8426" target="_blank" aria-label="LinkedIn">
+                 <span class="linkedin-icon">in</span>
+              </a>
+
+            </div>
+
+            </section>
+
+            <!-- RIGHT CONTACT FORM -->
+            <section class="contact-form-section">
+
+                <div class="form-content">
+
+                    <h1>Let's connect with SignBridge</h1>
+
+                    <p class="form-subtitle">
+                        Have a question or suggestion?
+                        Send us a message. We'd love to hear from you.
+                    </p>
+
+                    <form id="contactForm">
+
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input
+                                type="text"
+                                id="name"
+                                placeholder="Your name"
+                                required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="emailInput">Email</label>
+                            <input
+                              type="email"
+                              id="emailInput"
+                              name="email"
+                              class="form-input"
+                              placeholder="Email Address"
+                              autocomplete="email"
+                              aria-describedby="emailError"
+                              required
+                            >
+
+                            <small class="validation-message" id="emailError" aria-live="polite"></small>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Phone number</label>
+                            <input
+                                type="tel"
+                                id="phone"
+                                placeholder=" 00000 00000">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">How can we help?</label>
+                            <textarea
+                                id="message"
+                                rows="4"
+                                placeholder="Tell us a little about your message..."
+                                required></textarea>
+                        </div>
+
+                        <div class="services">
+                            <h3>What is your enquiry about?</h3>
+
+                            <div class="service-options">
+                                <label>
+                                    <input type="checkbox" name="service" value="Sign Language Learning">
+                                    Sign Language Learning
+                                </label>
+
+                                <label>
+                                    <input type="checkbox" name="service" value="Sign Recognition">
+                                    Sign Recognition
+                                </label>
+
+                                <label>
+                                    <input type="checkbox" name="service" value="Technical Support">
+                                    Technical Support
+                                </label>
+
+                                <label>
+                                    <input type="checkbox" name="service" value="Text to Speech">
+                                    Text to Speech
+                                </label>
+
+                                <label>
+                                    <input type="checkbox" name="service" value="Suggestions">
+                                    Suggestions
+                                </label>
+
+                                <label>
+                                    <input type="checkbox" name="service" value="Other">
+                                    Other
+                                </label>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="submit-btn">
+                            Submit
+                        </button>
+
+                    </form>
+
+                </div>
+
+            </section>
+
+        </div>
+
+    </main>
+
+    <footer>
+        <p>© 2026 SignBridge. Connecting People Through Communication.</p>
+    </footer>
+
+</body>
+</html>
+
+
+
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+
+    // =================================
+    // GET FORM ELEMENTS
+    // =================================
+
+    const contactForm = document.getElementById("contactForm");
+
+    const nameInput = document.getElementById("name");
+    const emailInput = document.getElementById("emailInput");
+    const phoneInput = document.getElementById("phone");
+    const messageInput = document.getElementById("message");
+    const emailError = document.getElementById("emailError");
+
+    // Gmail validation: minimum 6 characters before @gmail.com
+    const emailPattern =
+        /^(?!\.)(?!.*\.\.)[A-Za-z0-9](?:[A-Za-z0-9.]{4,}[A-Za-z0-9])@gmail\.com$/i;
+
+
+    // =================================
+    // COMMON VALIDATION FUNCTIONS
+    // =================================
+
+    function showError(input, message, errorElement = null) {
+
+        input.classList.remove("valid");
+        input.classList.add("invalid");
+
+        input.setAttribute("aria-invalid", "true");
+
+        if (errorElement) {
+            errorElement.textContent = message;
+            errorElement.style.display = "block";
+        } else {
+            input.setCustomValidity(message);
+        }
+
+        return false;
+    }
+
+    function showSuccess(input, errorElement = null) {
+
+        input.classList.remove("invalid");
+        input.classList.add("valid");
+
+        input.setAttribute("aria-invalid", "false");
+        input.setCustomValidity("");
+
+        if (errorElement) {
+            errorElement.textContent = "";
+            errorElement.style.display = "none";
+        }
+
+        return true;
+    }
+
+
+    // =================================
+    // NAME VALIDATION
+    // MINIMUM 5 - MAXIMUM 15
+    // ONLY ENGLISH ALPHABETS
+    // =================================
+
+    function validateName() {
+
+        const name = nameInput.value;
+
+        if (name.trim() === "") {
+            return showError(
+                nameInput,
+                "Please enter your name."
+            );
+        }
+
+        if (name.length < 5) {
+            return showError(
+                nameInput,
+                "Name must contain at least 5 characters."
+            );
+        }
+
+        if (name.length > 15) {
+            return showError(
+                nameInput,
+                "Maximum 15 characters allowed."
+            );
+        }
+
+        if (!/^[A-Za-z]{5,15}$/.test(name)) {
+            return showError(
+                nameInput,
+                "Only English alphabets are allowed. No numbers, spaces or special characters."
+            );
+        }
+
+        return showSuccess(nameInput);
+    }
+
+    nameInput.addEventListener("input", function () {
+
+        this.value = this.value
+            .replace(/[^A-Za-z]/g, "")
+            .slice(0, 15);
+
+        validateName();
+    });
+
+
+    // =================================
+    // EMAIL VALIDATION
+    // GMAIL ONLY
+    // MINIMUM 6 CHARACTERS BEFORE @
+    // =================================
+
+    function validateEmail() {
+
+        const email = emailInput.value.trim();
+
+        if (email === "") {
+            return showError(
+                emailInput,
+                "Please enter your Gmail address.",
+                emailError
+            );
+        }
+
+        if (!emailPattern.test(email)) {
+            return showError(
+                emailInput,
+                "Please enter a valid Gmail address with at least 6 characters before @gmail.com.",
+                emailError
+            );
+        }
+
+        return showSuccess(emailInput, emailError);
+    }
+
+    emailInput.addEventListener("input", function () {
+
+        this.setCustomValidity("");
+        validateEmail();
+
+    });
+
+
+    // =================================
+    // MOBILE NUMBER VALIDATION
+    // EXACTLY 10 DIGITS
+    // =================================
+
+    function validatePhone() {
+
+        const phone = phoneInput.value;
+
+        // Mobile number is optional
+        if (phone === "") {
+            return showSuccess(phoneInput);
+        }
+
+        if (!/^[0-9]{10}$/.test(phone)) {
+            return showError(
+                phoneInput,
+                "Please enter exactly 10 digits."
+            );
+        }
+
+        return showSuccess(phoneInput);
+    }
+
+    phoneInput.addEventListener("input", function () {
+
+        this.value = this.value
+            .replace(/[^0-9]/g, "")
+            .slice(0, 10);
+
+        validatePhone();
+    });
+
+
+
+
+    // =================================
+    // MESSAGE VALIDATION
+    // =================================
+
+    function validateMessage() {
+
+        const message = messageInput.value.trim();
+
+        if (message.length > 50) {
+            return showError(
+                messageInput,
+                "Please enter at least 50 characters."
+            );
+        }
+
+        return showSuccess(messageInput);
+    }
+
+    messageInput.addEventListener("input", validateMessage);
+
+
+    
+
+
+    // =================================
+    // FORM SUBMISSION
+    // =================================
+
+    contactForm.addEventListener("submit", function (event) {
+
+        event.preventDefault();
+
+        const nameValid = validateName();
+        const emailValid = validateEmail();
+        const phoneValid = validatePhone();
+        const messageValid = validateMessage();
+
+        if (
+            !nameValid ||
+            !emailValid ||
+            !phoneValid ||
+            !messageValid
+        ) {
+
+            const firstInvalid = contactForm.querySelector(".invalid");
+
+            if (firstInvalid) {
+                firstInvalid.focus();
+            }
+
+            return;
+        }
+
+
+        // =================================
+        // GET SELECTED ENQUIRY OPTIONS
+        // =================================
+
+        const selectedServices = Array.from(
+            document.querySelectorAll(
+                'input[name="service"]:checked'
+            )
+        ).map(item => item.value).join(", ");
+
+
+        // =================================
+        // PREPARE EMAIL
+        // =================================
+
+        const receiver = "abdul8426n@gmail.com";
+
+        const subject = encodeURIComponent(
+            "SignBridge Contact Enquiry"
+        );
+
+        const body = encodeURIComponent(
+            "Name: " + nameInput.value +
+            "\nEmail: " + emailInput.value.trim() +
+            "\nMobile: " + phoneInput.value +
+            "\nEnquiry: " + (selectedServices || "Not specified") +
+            "\n\nMessage:\n" + messageInput.value.trim()
+        );
+
+
+        // =================================
+        // OPEN EMAIL APPLICATION
+        // =================================
+
+        window.location.href =
+            "mailto:" + receiver +
+            "?subject=" + subject +
+            "&body=" + body;
+
+    });
+
+});
+</script>
+
+
+
+<style>
+    
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: linear-gradient(
+        120deg,
+        #eee3ff,
+        #fbfaff,
+        #eee5ff
+    );
+    color: #17152b;
+    overflow-x: hidden;
+}
+
+/* NAVBAR - MATCHES HOME PAGE */
+
+.navbar {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background: #ffffff;
+    box-shadow: 0 3px 15px rgba(96, 40, 217, 0.06);
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: 800;
+    color: #17152b;
+    text-decoration: none;
+}
+
+.logo span {
+    color: #6028d9;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #302b42;
+    font-size: 14px;
+    font-weight: 600;
+    transition: color 0.2s ease;
+}
+
+.nav-links a:hover {
+    color: #6028d9;
+}
+
+.nav-links a.active-link {
+    color: #6028d9;
+    font-weight: 800;
+}
+
+.nav-links .login-btnnn {
+    background: #6028d9;
+    color: white;
+    padding: 12px 23px;
+    border-radius: 30px;
+}
+
+.nav-links .login-btnnn:hover {
+    background: #4e17ce;
+    color: white;
+}
+
+/* CONTACT SECTION */
+
+.contact-wrapper {
+    padding: 65px 7%;
+}
+
+.contact-container {
+    max-width: 1150px;
+    min-height: 650px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 35% 65%;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 15px 45px rgba(70, 48, 120, 0.10);
+}
+
+/* LEFT PANEL */
+
+.contact-info {
+    background: #57369f;
+    color: white;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+
+.window-dots {
+    display: flex;
+    gap: 6px;
+    margin-bottom: 45px;
+}
+
+.window-dots span {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: #f7b6d2;
+}
+
+.window-dots span:nth-child(2) {
+    background: #ffd16f;
+}
+
+.window-dots span:nth-child(3) {
+    background: #8de3b2;
+}
+
+.info-content h2 {
+    font-size: 25px;
+    margin-bottom: 14px;
+}
+
+.info-description {
+    font-size: 13px;
+    line-height: 1.8;
+    color: #e4daf8;
+    margin-bottom: 35px;
+}
+
+.info-item {
+    margin-bottom: 30px;
+}
+
+.info-heading {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 10px;
+}
+
+.info-icon {
+    font-size: 19px;
+}
+
+.info-heading h3 {
+    font-size: 15px;
+}
+
+.info-item p,
+.info-item span,
+.info-item a {
+    display: block;
+    font-size: 12px;
+    line-height: 1.8;
+    color: #e4daf8;
+    margin-left: 31px;
+}
+
+.info-item a {
+    color: white;
+    font-weight: 600;
+    text-decoration: none;
+    margin-top: 5px;
+}
+
+.info-item a:hover {
+    text-decoration: underline;
+}
+
+/* SOCIAL LINKS */
+
+.social-links {
+    display: flex;
+    gap: 15px;
+    margin-top: auto;
+    padding-top: 35px;
+}
+
+.social-links a {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.18);
+    color: white;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.3s ease;
+}
+
+.social-links a span {
+    color: white;
+    font-weight: 800;
+    display: inline-block;
+}
+
+.facebook-icon {
+    font-size: 23px;
+}
+
+.instagram-icon {
+    font-size: 27px;
+}
+
+.linkedin-icon {
+    font-size: 15px;
+}
+
+.social-links a i {
+    font-size: 18px;
+    color: white;
+}
+
+.social-links a:hover {
+    background: white;
+    color: #57369f;
+}
+
+.social-links a:hover span,
+.social-links a:hover i {
+    color: #57369f;
+}
+
+/* RIGHT PANEL */
+
+.contact-form-section {
+    padding: 65px 11%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.form-content {
+    width: 100%;
+    max-width: 550px;
+}
+
+.form-content h1 {
+    font-size: 27px;
+    color: #17152b;
+    margin-bottom: 12px;
+}
+
+.form-subtitle {
+    font-size: 13px;
+    color: #77738a;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+/* FORM */
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #302b45;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 13px 14px;
+    border: 1px solid #e4e0eb;
+    border-radius: 7px;
+    outline: none;
+    font-family: 'Inter', sans-serif;
+    font-size: 13px;
+    color: #17152b;
+    background: #ffffff;
+    transition: 0.3s;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: #7137d5;
+    box-shadow: 0 0 0 3px rgba(113, 55, 213, 0.09);
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 110px;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: #aaa5b7;
+}
+
+.validation-message {
+    display: none;
+    color: #d93025;
+    font-size: 11px;
+    margin-top: 6px;
+    line-height: 1.5;
+}
+
+.form-group input.invalid,
+.form-group textarea.invalid {
+    border-color: #d93025;
+}
+
+.form-group input.valid,
+.form-group textarea.valid {
+    border-color: #269b59;
+}
+
+/* SERVICES */
+
+.services {
+    margin-top: 25px;
+    margin-bottom: 25px;
+}
+
+.services h3 {
+    font-size: 13px;
+    margin-bottom: 15px;
+    color: #302b45;
+}
+
+.service-options {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+}
+
+.service-options label {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    font-size: 12px;
+    color: #55516a;
+    cursor: pointer;
+}
+
+.service-options input {
+    accent-color: #7137d5;
+    width: 15px;
+    height: 15px;
+}
+
+/* SUBMIT BUTTON */
+
+.submit-btn {
+    width: 100%;
+    padding: 15px;
+    background: #7950d7;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.submit-btn:hover {
+    background: #57369f;
+    transform: translateY(-2px);
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 25px 15px;
+    color: #77738a;
+    font-size: 12px;
+    background: #ffffff;
+    border-top: 1px solid #eee9f8;
+}
+
+/* TABLET */
+
+@media (max-width: 850px) {
+    .contact-wrapper {
+        padding: 40px 4%;
+    }
+
+    .contact-container {
+        grid-template-columns: 38% 62%;
+    }
+
+    .contact-info {
+        padding: 25px 20px;
+    }
+
+    .contact-form-section {
+        padding: 45px 7%;
+    }
+
+    .form-content h1 {
+        font-size: 23px;
+    }
+}
+
+/* NAVBAR MOBILE */
+
+@media (max-width: 650px) {
+    .navbar {
+        padding: 15px 5%;
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .nav-links {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 16px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+}
+
+/* CONTACT MOBILE */
+
+@media (max-width: 600px) {
+    .contact-wrapper {
+        padding: 25px 15px;
+    }
+
+    .contact-container {
+        grid-template-columns: 1fr;
+        border-radius: 12px;
+    }
+
+    .contact-info {
+        min-height: 440px;
+        padding: 25px;
+    }
+
+    .window-dots {
+        margin-bottom: 30px;
+    }
+
+    .info-description {
+        margin-bottom: 25px;
+    }
+
+    .info-item {
+        margin-bottom: 22px;
+    }
+
+    .social-links {
+        padding-top: 20px;
+    }
+
+    .contact-form-section {
+        padding: 35px 23px;
+    }
+
+    .form-content h1 {
+        font-size: 23px;
+    }
+
+    .service-options {
+        grid-template-columns: 1fr 1fr;
+        gap: 14px 8px;
+    }
+
+    footer {
+        line-height: 1.7;
+    }
+}
+
+</style>
