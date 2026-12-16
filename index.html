@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SignBridge - Home</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+
+        <a href="index.html" class="logo">
+            Sign<span>Bridge</span>
+        </a>
+
+        <nav class="nav-links">
+            <a href="index.html" data-page="index.html">Home</a>
+            <a href="learn.html" data-page="learn.html">Learn</a>
+            <a href="plans.html" data-page="plans.html">Plans</a>
+            <a href="about.html" data-page="about.html">About Us</a>
+            <a href="contact.html" data-page="contact.html">Contact</a>
+            <a href="login.html" class="login-btnn">Log In</a>
+        </nav>
+
+    </header>
+
+    <!-- HOME CONTENT -->
+    <main id="homeContent">
+
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+
+                <span class="tag">SIGN LANGUAGE</span>
+
+                <h1>
+                    Breaking Barriers,<br>
+                    <span>Connecting People.</span>
+                </h1>
+
+                <p>
+                    Bridging the communication gap through
+                    Indian Sign Language and technology.
+                    Your hands can speak!
+                </p>
+
+                <a href="login.html" class="main-btn">
+                    Get Started →
+                </a>
+
+            </div>
+
+            <div class="hero-image">
+                <img
+                    id="heroSignPhoto"
+                    alt=""
+                    fetchpriority="high"
+                >
+            </div>
+
+        </section>
+
+    </main>
+
+
+</body>
+</html>
+
+
+
+<!-- style section -->
+
+<style>
+    * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: #fbfaff;
+    color: #17152b;
+}
+
+/* NAVBAR */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background: #ffffff;
+    box-shadow: 0 3px 15px rgba(96, 40, 217, 0.06);
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: 800;
+    color: #17152b;
+    text-decoration: none;
+}
+
+.logo span {
+    color: #6028d9;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #302b42;
+    font-size: 14px;
+    font-weight: 600;
+    transition: color 0.2s ease;
+}
+
+.nav-links a:hover {
+    color: #6028d9;
+}
+
+/* ACTIVE PAGE */
+
+.nav-links a.active-link {
+    color: #6028d9;
+    font-weight: 800;
+}
+
+/* LOGIN BUTTON */
+
+.nav-links .login-btnnn {
+    background: #6028d9;
+    color: white;
+    padding: 12px 23px;
+    border-radius: 30px;
+}
+
+.nav-links .login-btnnn:hover {
+    background: #4e17ce;
+    color: white;
+}
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 520px;
+    padding: 65px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 55px;
+    background: linear-gradient(
+        120deg,
+        #eee3ff,
+        #fbfaff,
+        #eee5ff
+    );
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.tag {
+    display: inline-block;
+    background: #e7d9ff;
+    color: #6028d9;
+    padding: 10px 18px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 22px;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 4.5vw, 60px);
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #6028d9;
+}
+
+.hero p {
+    color: #747184;
+    font-size: 17px;
+    line-height: 1.8;
+    max-width: 520px;
+    margin-bottom: 30px;
+}
+
+.main-btn {
+    display: inline-block;
+    background: linear-gradient(90deg, #4e17ce, #7135ed);
+    color: white;
+    text-decoration: none;
+    padding: 16px 30px;
+    border-radius: 35px;
+    font-weight: 700;
+    box-shadow: 0 10px 25px rgba(96, 40, 217, 0.22);
+}
+
+.main-btn:hover {
+    opacity: 0.9;
+}
+
+.hero-image {
+    flex: 1;
+    text-align: center;
+}
+
+.hero-image img {
+    width: 100%;
+    max-width: 480px;
+    height: 340px;
+    object-fit: cover;
+    border-radius: 25px;
+    border: 5px solid white;
+    box-shadow: 0 12px 30px rgba(96, 40, 217, 0.15);
+    display: block;
+    margin: 0 auto;
+}
+
+/* PHOTO SECTION */
+
+.photos {
+    padding: 65px 8%;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.section-heading h2 {
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.section-heading h2 span {
+    color: #6028d9;
+}
+
+.section-heading p {
+    color: #747184;
+    line-height: 1.7;
+}
+
+.photo-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.photo-card {
+    background: white;
+    padding: 12px;
+    border-radius: 20px;
+    border: 1px solid #eee5ff;
+    box-shadow: 0 8px 25px rgba(96, 40, 217, 0.09);
+    text-align: center;
+    transition: 0.3s ease;
+    min-width: 0;
+}
+
+.photo-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 28px rgba(96, 40, 217, 0.16);
+}
+
+.photo-card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    display: block;
+    border-radius: 14px;
+}
+
+.photo-card h3 {
+    color: #6028d9;
+    font-size: 15px;
+    margin: 16px 5px 10px;
+}
+
+/* ABOUT SECTION */
+
+.about {
+    margin: 10px 8% 60px;
+    padding: 50px 35px;
+    text-align: center;
+    border-radius: 25px;
+    background: linear-gradient(120deg, #eee3ff, #f9f6ff);
+}
+
+.about h2 {
+    font-size: 30px;
+    margin-bottom: 18px;
+}
+
+.about h2 span {
+    color: #6028d9;
+}
+
+.about p {
+    max-width: 750px;
+    margin: auto;
+    color: #625b70;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+/* FOOTER */
+
+footer {
+    background: #302052;
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+footer h2 {
+    margin-bottom: 10px;
+}
+
+footer p {
+    color: #e2d7f5;
+    font-size: 13px;
+    margin-top: 10px;
+}
+
+/* TABLET RESPONSIVE */
+
+@media (max-width: 950px) {
+
+    .navbar {
+        padding: 20px 5%;
+    }
+
+    .nav-links {
+        gap: 18px;
+    }
+
+    .hero {
+        padding: 55px 6%;
+        gap: 30px;
+    }
+
+    .photo-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 650px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 18px;
+        padding: 20px 5%;
+    }
+
+    .nav-links {
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+    .nav-links .login-btnnn {
+        padding: 8px 15px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 50px 6%;
+        gap: 35px;
+    }
+
+    .hero h1 {
+        font-size: 35px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    .hero-image {
+        width: 100%;
+    }
+
+    .hero-image img {
+        height: 250px;
+    }
+
+    .photos {
+        padding: 45px 5%;
+    }
+
+    .section-heading h2 {
+        font-size: 25px;
+    }
+
+    .photo-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px;
+    }
+
+    .photo-card {
+        padding: 8px;
+        border-radius: 16px;
+    }
+
+    .photo-card img {
+        height: 155px;
+    }
+
+    .photo-card h3 {
+        font-size: 12px;
+        margin-top: 12px;
+    }
+
+    .about {
+        margin: 0 5% 40px;
+        padding: 30px 20px;
+    }
+
+    .about h2 {
+        font-size: 25px;
+    }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 380px) {
+
+    .photo-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .photo-card img {
+        height: 220px;
+    }
+
+}
+</style>
